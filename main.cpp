@@ -1,7 +1,7 @@
 #include <iostream>
 
-#include "src/hello.hpp"
+#include "src/chain.hpp"
 
 int main() {
-  std::cout << hello() << std::endl;
+  std::cout << chain() << std::endl;
 }
